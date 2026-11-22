@@ -21,3 +21,13 @@ markdown: kramdown
 kramdown:
   input: GFM
 permalink: /:title/
+
+# Canonical URL and local build exclusions
+url: "https://xy-su.github.io"
+baseurl: ""
+exclude:
+  - README.md
+  - MAINTENANCE.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor

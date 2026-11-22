@@ -1,18 +1,27 @@
-# Personal Site (GitHub Pages)
+# Xinyu Su — Academic Homepage
 
-This is a minimal, clean academic homepage using GitHub Pages + **jekyll-theme-minimal**.
+保留原有蓝色、白底、左侧个人信息区，内容按独立页面组织：
 
-## Quick start
-1. Create a repository named `xy-su.github.io` (public).
-2. Upload these files to the repository root (or push via git).
-3. In **Settings → Pages**, ensure the source is set to `Deploy from a branch` on the `main` branch (root).
-4. Edit `_config.yml`, `index.md`, and the pages in this repo to personalise content.
-5. (Optional) Add `assets/profile.jpg` and `assets/cv.pdf` for your photo and CV.
+- About：简介、研究兴趣、近期动态、教育与工作经历。
+- Publications：按年份排列的完整论文列表。
+- Research：研究方向、相关论文及项目链接。
+- Service：会议 PC、期刊审稿和 Session Chair。
 
-## Customisation
-- Site title/description/socials in `_config.yml`.
-- Add pages (`.md`) and link them from `index.md`.
-- Add Google Analytics or custom SEO via `jekyll-seo-tag` (already enabled).
+网站继续使用 GitHub Pages + Jekyll。详细更新和发布方法见 [中文维护说明](MAINTENANCE.md)。
 
-## License
-MIT for your content; the theme is `jekyll-theme-minimal` (supported by GitHub Pages).
+## 文件位置
+
+| 内容 | 文件 |
+| --- | --- |
+| 首页与 News | `index.md` |
+| 论文 | `publications.md` |
+| 研究方向 | `research.md` |
+| 学术服务 | `service.md` |
+| 既有项目详情 | `projects.md` |
+| 导航栏目 | `_data/navigation.yml` |
+| 姓名、单位、邮箱、社交链接 | `_config.yml` |
+| 照片、论文 | `assets/profile.jpg`、`assets/papers/` |
+| 公共布局 | `_layouts/default.html` |
+| 全站样式 | `assets/site.css` |
+
+旧的 `assets/style.css` 和 `_includes/sidebar.html` 保留，但新布局没有引用它们。修改外观请编辑上表中的公共布局和全站样式。

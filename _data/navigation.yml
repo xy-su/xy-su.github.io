@@ -1,0 +1,12 @@
+- title: About
+  url: /
+  key: about
+- title: Publications
+  url: /publications/
+  key: publications
+- title: Research
+  url: /research/
+  key: research
+- title: Service
+  url: /service/
+  key: service

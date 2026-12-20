@@ -42,6 +42,7 @@ body {
 h1, h2, h3 { color: var(--blue); font-weight: 600; line-height: 1.35; letter-spacing: .3px; }
 h1 { font-size: 2rem; margin: 0 0 1.2rem; }
 main h2 { font-size: 1.3rem; margin: 2rem 0 .8rem; padding-top: 1.2rem; border-top: 1px solid var(--line); }
+main > h2:first-child { margin-top: 0; padding-top: 0; border-top: 0; }
 h3 { font-size: 1.1rem; }
 p { margin: 0 0 1rem; }
 a { color: var(--blue); text-decoration: none; overflow-wrap: anywhere; }

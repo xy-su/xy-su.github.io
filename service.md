@@ -5,8 +5,6 @@ nav: service
 permalink: /service/
 ---
 
-# Academic Service
-
 ## Conference PC Member
 
 - **AISTATS** — 2025, 2026, 2027
@@ -15,6 +13,7 @@ permalink: /service/
 - **PAKDD** — 2026
 - **ICLR** — 2027
 - **WSDM** — 2027
+- **CVPR** — 2027
 
 ## Journal Reviewer
 

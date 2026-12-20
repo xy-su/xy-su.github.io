@@ -10,7 +10,7 @@ permalink: /publications/
 ## 2026
 
 - **NeurIPS’26** — *[GCD: GCM-consistent Diffusion for Zero-shot Downscaling across Heterogeneous GCMs]({{ "/assets/papers/GCD.pdf" | relative_url }})*  
-  Ruian Tie, Wenbo Xiong, Zhengyu Shi, <u><b>Xinyu Su</b></u>, Chenyu Jiang, Libo Wu*, Hao Li*  
+  Ruian Tie, Wenbo Xiong, Zhengyu Shi, <u><b>Xinyu Su</b></u>, Chenyu Jiang, Libo Wu, Hao Li
   [Paper]({{ "/assets/papers/GCD_GCM.pdf" | relative_url }}) | [Code](https://github.com/shawnvonbohr/GCD-Climate-Downscaling)
 
 - **AAAI’26** — *[Generalising Traffic Forecasting to Regions without Traffic Observations]({{ "/assets/papers/GenCast.pdf" | relative_url }})*  
